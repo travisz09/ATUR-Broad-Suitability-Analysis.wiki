@@ -1,2 +1,32 @@
 
-There are no common guidelines on how GIS-based Multi-criteria Decision Analysis should be conducted or what criteria to use [Sallwey et al., 2019](10.1139/er-2018-0069). However Sallwey and others [2019](10.1139/er-2018-0069)
+There are no common guidelines on how GIS-based Multi-criteria Decision Analysis (MCDA) should be conducted or what criteria to use [Sallwey et al., 2019](http://www.nrcresearchpress.com/doi/10.1139/er-2018-0069). However, Sallwey and others [2019](http://www.nrcresearchpress.com/doi/10.1139/er-2018-0069) created a database consisting of 66 GIS-based MCDA studies mapping MAR suitability from 1996 - 2017. We utilized the [INOWAS database](https://www.inowas.com/tools/t04-database-for-gis-mcda/) to determine the most common criteria used for MAR suitability mapping. The Table 1 shows the most utilized criteria among all MAR studies in their database. Table 2 shows the ten most common criteria used among studies with out a specific type of MAR defined. 
+
+**Table 1. top twenty criteria Used in 66 GIS-Based MCDA MAR Studies
+|     Criteria             |Frequency|
+|--------------------------|---------|
+|Slope                     |57       |   
+|Land Use/Land Cover       |43       |
+|Geology/Lithology         |32       |
+|Soil type/Soil Texture    |30       |
+|Drainage Density/intensity|25       |
+|Geomorphology             |22       |
+|Aquifer Thickness         |19       |
+|Hydrological Soils        |17       |
+|Groundwater Level         |16       |
+|Lineament Density         |15       |
+|Aquifer Transmissivity    |11       |
+|Distance btw Supply/sink  |11       |
+|Groundwater - Salinity    |10       |
+|Rainfall                  |9        |
+|Distance to Urban Areas   |8        |
+|Distance to roads         |8        |
+|Hydrogeology              |6        |
+|Runoff Coefficient        |6        |
+|Soil Depth                |5        |
+|Water Table Fluctuation   |5        |
+|Unsaturated Zone Thickness|5        |
+|Elevation source to sink  |5        |
+|Drainage order number     |5        |
+|Aquifer permeability      |5        |
+|Aquifer storage capacity  |5        |
+|--------------------------|---------|
