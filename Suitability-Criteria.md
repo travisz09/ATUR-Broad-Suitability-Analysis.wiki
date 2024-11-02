@@ -36,4 +36,19 @@ There are no common guidelines on how GIS-based Multi-criteria Decision Analysis
 |--------------------------|---------|
 |Slope|14|
 |Geology/lithology|14|
+|Drainage density/intensity|13|
+|Land Use Land Cover|13|
+|Soil Type/texture|10|
+|Lineament density|9|
+|Geomorphology|8|
+|Groundwater Level|5|
+|Hydrological Soils|3|
+|Soil Depth|3|
+|Aquifer Permability|3|
+|Aquifer Storage capacity|3|
+|Rainfall|3|
+|Drainage order number|2|
+|Fractured outcrop|2|
+|Distance btw supply & sink|2|
+|Aquifer Transmissivity|2|
 
