@@ -29,4 +29,3 @@ There are no common guidelines on how GIS-based Multi-criteria Decision Analysis
 |Drainage order number     |5        |
 |Aquifer permeability      |5        |
 |Aquifer storage capacity  |5        |
-|--------------------------|---------|
