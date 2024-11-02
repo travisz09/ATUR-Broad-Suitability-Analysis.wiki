@@ -1,1 +1,2 @@
 
+There are no common guidelines on how GIS-based Multi-criteria Decision Analysis should be conducted or what criteria to use [Sallwey et al., 2019](10.1139/er-2018-0069). However Sallwey and others [2019](10.1139/er-2018-0069)
