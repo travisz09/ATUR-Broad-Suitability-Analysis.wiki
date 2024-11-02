@@ -1,7 +1,7 @@
 
 There are no common guidelines on how GIS-based Multi-criteria Decision Analysis (MCDA) should be conducted or what criteria to use [Sallwey et al., 2019](http://www.nrcresearchpress.com/doi/10.1139/er-2018-0069). However, Sallwey and others [2019](http://www.nrcresearchpress.com/doi/10.1139/er-2018-0069) created a database consisting of 66 GIS-based MCDA studies mapping MAR suitability from 1996 - 2017. We utilized the [INOWAS database](https://www.inowas.com/tools/t04-database-for-gis-mcda/) to determine the most common criteria used for MAR suitability mapping. The Table 1 shows the most utilized criteria among all MAR studies in their database. Table 2 shows the ten most common criteria used among studies with out a specific type of MAR defined. 
 
-**Table 1. top twenty criteria Used in 66 GIS-Based MCDA MAR Studies
+**Table 1.** _top twenty criteria Used in 66 GIS-Based MCDA MAR Studies_
 |     Criteria             |Frequency|
 |--------------------------|---------|
 |Slope                     |57       |   
