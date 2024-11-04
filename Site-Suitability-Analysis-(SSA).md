@@ -1,5 +1,11 @@
+Site Suitability Analysis (SSA)([Itani et al., 2022](https://linkinghub.elsevier.com/retrieve/pii/S0301479722017352)) is often employed to map suitability for Managed Aquifer Recharge (MAR)-- what Dillon ([2005](http://link.springer.com/10.1007/s10040-004-0413-6)) describes as the purposeful recharge of water to targeted confined or unconfined aquifers for further use or environmental benefit, or in identifying Groundwater Potential Zones (GPZs), sometimes referred to as Groundwater potential sites (GWPS)([Suliman et al., 2022](https://www.gaee.agh.edu.pl/gaee/article/view/207)).
 
-There are no common guidelines on how GIS-based Multi-criteria Decision Analysis (MCDA) should be conducted or what criteria to use [Sallwey et al., 2019](http://www.nrcresearchpress.com/doi/10.1139/er-2018-0069). However, Sallwey and others [2019](http://www.nrcresearchpress.com/doi/10.1139/er-2018-0069) created a database consisting of 66 GIS-based MCDA studies mapping MAR suitability from 1996 - 2017. We utilized the [INOWAS database](https://www.inowas.com/tools/t04-database-for-gis-mcda/) to determine the most common criteria used for MAR suitability mapping. The Table 1 shows the most utilized criteria among all MAR studies in their database. Table 2 shows the ten most common criteria used among studies with out a specific type of MAR defined. 
+Compare and contrast MAR with more Incidental recharge analyses like GPZ and GWPS 
+
+
+
+
+There are no common guidelines on how GIS-based Multi-criteria Decision Analysis (MCDA) should be conducted or what criteria to use [Sallwey et al., 2019](http://www.nrcresearchpress.com/doi/10.1139/er-2018-0069). However, Sallwey and others [2019](http://www.nrcresearchpress.com/doi/10.1139/er-2018-0069) created a database of 66 GIS-based MCDA studies mapping MAR suitability from 1996 - 2017. We used the [INOWAS database](https://www.inowas.com/tools/t04-database-for-gis-mcda/) to determine the most common criteria for MAR suitability mapping. Table 1 shows their database's most utilized criteria among all MAR studies. Table 2 shows the ten most common criteria used among studies without a specific type of MAR defined. 
 
 **Table 1.** _Suitability criteria used in five or more studies among all MCDA MAR studies_ 
 |     Criteria             |Frequency|
