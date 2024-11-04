@@ -1,6 +1,32 @@
 Site Suitability Analysis (SSA)([Itani et al., 2022](https://linkinghub.elsevier.com/retrieve/pii/S0301479722017352)) is often employed to map suitability for Managed Aquifer Recharge (MAR)-- what Dillon ([2005](http://link.springer.com/10.1007/s10040-004-0413-6)) describes as the purposeful recharge of water to targeted confined or unconfined aquifers for further use or environmental benefit, or in identifying Groundwater Potential Zones (GPZs), sometimes referred to as Groundwater potential sites (GWPS)([Suliman et al., 2022](https://www.gaee.agh.edu.pl/gaee/article/view/207)).
 
-Compare and contrast MAR with more Incidental recharge analyses like GPZ and GWPS 
+_Compare and contrast MAR with more Incidental recharge analyses like GPZ and GWPS_ 
+
+Multi-criteria decision analysis with GIS, often referred to as GIS-MCDA (Malczewski 1999;Fathi et al., 2021), MCDA (Baghel et al., 2023; Itani et al., 2022), or MCDM (Raja Shekar and Mathew, 2023; Souei and Zouaghi 2021) is a methodology to evaluate alternative solutions to a problem given a specific goal(Malczewski 1999;Fathi et al., 2021). Fathi and others (2021) outline the following five steps to this process for GIS-MCDA for MAR suitability:
+
+1. Problem Statement
+
+> define objectives
+
+2. Screening of Suitable Areas
+
+> rough screening 
+
+3. Suitability Mapping
+
+> i. criteria
+
+> ii. Decision Rule
+
+> iii. Normalization
+
+> iv. Weight allocation
+
+4. Sensitivity Analysis
+
+> Assess robustness
+
+5. MAR Suitability Map
 
 
 
