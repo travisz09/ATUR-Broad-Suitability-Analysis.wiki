@@ -1,6 +1,6 @@
 Site Suitability Analysis (SSA)([Itani et al., 2022](https://linkinghub.elsevier.com/retrieve/pii/S0301479722017352)) is often employed to map suitability for Managed Aquifer Recharge (MAR)-- what Dillon ([2005](http://link.springer.com/10.1007/s10040-004-0413-6)) describes as the purposeful recharge of water to targeted confined or unconfined aquifers for further use or environmental benefit, or in identifying Groundwater Potential Zones (GPZs), sometimes referred to as Groundwater potential sites (GWPS)([Suliman et al., 2022](https://www.gaee.agh.edu.pl/gaee/article/view/207)).
 
-_Compare and contrast MAR with more Incidental recharge analyses like GPZ and GWPS_ 
+_Compare and contrast MAR with more Incidental recharge analyses like GPZ and GWPS_ (Ryan to add)
 
 Multi-criteria decision analysis with GIS, often referred to as GIS-MCDA (Malczewski 1999;Fathi et al., 2021), MCDA (Baghel et al., 2023; Itani et al., 2022), or MCDM (Raja Shekar and Mathew, 2023; Souei and Zouaghi 2021) is a methodology to evaluate alternative solutions to a problem given a specific goal(Malczewski 1999;Fathi et al., 2021). Fathi and others (2021) outline the following five steps to this process for GIS-MCDA for MAR suitability:
 
@@ -13,14 +13,33 @@ Multi-criteria decision analysis with GIS, often referred to as GIS-MCDA (Malcze
 > **rough screening** _"screening to exclude parts of the case study that are unsuitable for implementing the relevant MAR technique. The reasons for non-suitability in an area can be polyvalent and are problem conditional; constraint criteria and threshold values must be specified accordingly. This rough screening is needed to remove strictly unsuitable areas by applying the Boolean logic before proceeding to Suitability mapping, where areas are graded from low to high suitability."_ 
 
 3. Suitability Mapping
+> _"Suitability mapping consists of assigning weights to the selected criteria and combining the weighted criteria by decision rules in GIS. The weights reflect the relative importance of each criterion."_ 
 
 > i. criteria
 
 > ii. Decision Rule
 
+> The most common decision rules, according to Fathi and others (2021) are:
+> * OWA
+> * Fuzzy Logic
+> * Boolean Logic
+> * AHP
+> * WLC
+> * WOC
+> * Hybrid Approaches
+
 > iii. Normalization
 
 > iv. Weight allocation
+
+> The most common weighting methods, according to Fathi and others (2021) are:
+> * Rating methods
+> * Ranking methods
+> * Pairwise comparision
+> * Boolean logic
+> * Fuzzy Logic
+> * MIF
+> * Hybrid Approaches
 
 4. Sensitivity Analysis
 
