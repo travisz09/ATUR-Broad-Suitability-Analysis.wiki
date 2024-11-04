@@ -20,12 +20,12 @@ Multi-criteria decision analysis with GIS, often referred to as GIS-MCDA (Malcze
 > ii. Decision Rule
 
 > The most common decision rules, according to Fathi and others (2021) are:
-> * OWA
-> * Fuzzy Logic
-> * Boolean Logic
-> * AHP
-> * WLC
-> * WOC
+> * OWA (ordered weighted averaging) 
+> * Fuzzy Logic (membership functions)
+> * Boolean Logic (threshold values)
+> * AHP (Analytic hierarchy process)
+> * WLC (Weighted Linear Combination
+> * WOC (Weighted overlay combination)
 > * Hybrid Approaches
 
 > iii. Normalization
@@ -35,15 +35,18 @@ Multi-criteria decision analysis with GIS, often referred to as GIS-MCDA (Malcze
 > The most common weighting methods, according to Fathi and others (2021) are:
 > * Rating methods
 > * Ranking methods
-> * Pairwise comparision
+> * Pairwise comparison _see Saaty (1987)_
+
+Involves the computation of a consistency ratio, an indicator for the pairwise judgement consistency and thus a reference factor for determining the goodness of judgment (Chandio et al., 2013; Salwey et al., 2018)
 > * Boolean logic
 > * Fuzzy Logic
-> * MIF
+> * MIF (Multi-influencing factor) _see Shaban et al., 2005; and Valverde et al., 2016_
 > * Hybrid Approaches
 
 4. Sensitivity Analysis
 
-> Assess robustness
+> **Assess robustness** _" Sensitivity analyses uncover the relative change sin the final MAR suitability map when changing criteria or weights. These relative changes can be displayed by changing one factor at a time or all factors simultenously, depending on whether inter-factor influences are considered important or not. Various approaches to sensitivity analysis are summarized by Malczewski (1999, p 260). Commonly applied techniques for sensitivity analysis include PCA (Principal component analysis (Andreo et al., 2008), scaling methods (Kattaa et al., 2010), re-assigation of criterion values (Fenta et al. 2015; Gdoura et al., 2015l Fathi et al., 2020), and ocmbination of contrasting suitability classes using an area of interest technique (Fuentes and Vervoort, 2020)."_ 
+> For more information on sensitivity analyses _see (Malczewski 1999, Delgado and Sendra, 2004; Ligmann-Zielinska and Jankowski 2008; Feizizadeh et al., 2015)_
 
 5. MAR Suitability Map
 
@@ -103,3 +106,23 @@ There are no common guidelines on how GIS-based Multi-criteria Decision Analysis
 |Distance btw supply & sink|2|
 |Aquifer Transmissivity|2|
 
+**Table 3.** three shows the top ten criteria used in a Review of 30 GIS-MCDA from a more recent study (Fathi et al., 2021)
+|     Criteria             |Frequency|
+|--------------------------|---------|
+|Slope|23|
+|Lithology|15|
+|Drainage Density|14|
+|Geology|13|
+|LULC|11|
+|Soil|11|
+|Lineaments/faults|11|
+|Geomorphology|9|
+|Depth to Groundwater|9|
+|Topography|8|
+
+
+# Resources:
+
+Global MAR Inventory Database (Stefan and Ansems) 
+
+INOWAS 
