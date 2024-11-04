@@ -18,9 +18,9 @@ Multi-criteria decision analysis with GIS, often referred to as GIS-MCDA (Malcze
 > i. criteria
 
 > in Fathi and others' review of 30 GIS-MCDA MAR suitability papers:
-* more than half the studies applied some screening out using boolean logic often on one more criteria (LULC, soil, or geology)
-* Most of the studies (64%) used no more than seven criteria for suitability mapping with a dominant focus on physical land features and lithosphere characteristics.
-* Most of the studies (77%) include slope in the set of criteria. Note that a gentle slope enhances groundwater recharge by favoring infiltration, though this is most relevant in spreading methods. 
+> * more than half the studies applied some screening out using boolean logic often on one more criteria (LULC, soil, or geology)
+> * Most of the studies (64%) used no more than seven criteria for suitability mapping with a dominant focus on physical land features and lithosphere characteristics.
+> * Most of the studies (77%) include slope in the set of criteria. Note that a gentle slope enhances groundwater recharge by favoring infiltration, though this is most relevant in spreading methods. 
 
 > ii. Decision Rule
 
