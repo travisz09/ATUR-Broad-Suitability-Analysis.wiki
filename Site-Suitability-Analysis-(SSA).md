@@ -6,11 +6,11 @@ Multi-criteria decision analysis with GIS, often referred to as GIS-MCDA (Malcze
 
 1. Problem Statement
 
-> define objectives
+> **define objectives** _"The problem definition refers to identifying and formulating the proper decision problem analysis. This may include information on the purpose of MAR implementation and contingencies, such as source water and proposed MAR techniques. A clear understanding of the decision problem leads to the formulation of one or more MAR objectives."_ 
 
 2. Screening of Suitable Areas
 
-> rough screening 
+> **rough screening** _"screening to exclude parts of the case study that are unsuitable for implementing the relevant MAR technique. The reasons for non-suitability in an area can be polyvalent and are problem conditional; constraint criteria and threshold values must be specified accordingly. This rough screening is needed to remove strictly unsuitable areas by applying the Boolean logic before proceeding to Suitability mapping, where areas are graded from low to high suitability."_ 
 
 3. Suitability Mapping
 
