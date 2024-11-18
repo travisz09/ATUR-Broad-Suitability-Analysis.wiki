@@ -1,5 +1,19 @@
 Site Suitability Analysis (SSA)([Itani et al., 2022](https://linkinghub.elsevier.com/retrieve/pii/S0301479722017352)) is often employed to map suitability for Managed Aquifer Recharge (MAR)-- what Dillon ([2005](http://link.springer.com/10.1007/s10040-004-0413-6)) describes as the purposeful recharge of water to targeted confined or unconfined aquifers for further use or environmental benefit, or in identifying Groundwater Potential Zones (GPZs), sometimes referred to as Groundwater potential sites (GWPS)([Suliman et al., 2022](https://www.gaee.agh.edu.pl/gaee/article/view/207)).
 
+
+> "The selection of a suitable recharge site is another critical step in the design stage of a MAR project, as the site influences the selection of an appropriate recharge technique" [Sallwey et al., 2019](10.1139/er-2018-0069) _cites_ [Dillon 2005](10.1007/S10040-004-0413-6) [Rahman et al., 2012](https://linkinghub.elsevier.com/retrieve/pii/S0301479712000047) [Russo et al., 2015](https://ngwa.onlinelibrary.wiley.com/doi/10.1111/gwat.12213)
+
+
+> "Site suitability for MAR is often based on intrinsic factors like hydrogeology, topography, soil type, land-use, and climate as these factors control the groundwater recharge process." [Sallwey et al., 2019](10.1139/er-2018-0069)
+
+
+> "There are no guidelines or a common understanding on how suitability mapping should be conducted, and there is considerable variability as to what factors are assessed and how they are weighted" [Sallwey et al., 2019](10.1139/er-2018-0069)
+
+> "Even among experts, the relative importance of a criterion is highly debatable" [Sallwey et al., 2019](10.1139/er-2018-0069) _cites_ [Chowdhurry et al., 2010](http://link.springer.com/10.1007/s12665-009-0110-9)
+
+
+
+
 _Compare and contrast MAR with more Incidental recharge analyses like GPZ and GWPS_ (Ryan to add)
 
 Multi-criteria decision analysis with GIS, often referred to as GIS-MCDA (Malczewski 1999;Fathi et al., 2021), MCDA (Baghel et al., 2023; Itani et al., 2022), or MCDM (Raja Shekar and Mathew, 2023; Souei and Zouaghi 2021) is a methodology to evaluate alternative solutions to a problem given a specific goal(Malczewski 1999;Fathi et al., 2021). Fathi and others (2021) outline the following five steps to this process for GIS-MCDA for MAR suitability:
@@ -22,31 +36,64 @@ Multi-criteria decision analysis with GIS, often referred to as GIS-MCDA (Malcze
 > * Most of the studies (64%) used no more than seven criteria for suitability mapping with a dominant focus on physical land features and lithosphere characteristics.
 > * Most of the studies (77%) include slope in the set of criteria. Note that a gentle slope enhances groundwater recharge by favoring infiltration, though this is most relevant in spreading methods. 
 
-> ii. Decision Rule
+>> "The site suitability assessment for MAR can be acheived bby combining multi-criteria decision Analysis (MCDA) for solving spatial problems with geographical information systems (GIS). THe conjuctive use of tehse two distinct fields of science is known as GIS-MCDA" [Sallwey et al., 2019](10.1139/er-2018-0069) _cites_ [!Malczewski 2006](http://www.tandfonline.com/doi/abs/10.1080/13658810600661508)
 
-> The most common decision rules, according to Fathi and others (2021) are:
-> * OWA (ordered weighted averaging) 
-> * Fuzzy Logic (membership functions)
-> * Boolean Logic (threshold values)
-> * AHP (Analytic hierarchy process)
-> * WLC (Weighted Linear Combination
-> * WOC (Weighted overlay combination)
-> * Hybrid Approaches
+Weighting methods define the relative importance of criteria, while decision rules apply those weights to evaluate and rank alternatives.
 
-> iii. Normalization
+# **Multi-criteria decision making (MCDM)**
 
-> iv. Weight allocation
+MCDM is a process used to evlate and rank multiple alternatives based on several conflicting criteria. It helps decision-makers systematically analyze trade-offs to select the best option in complex decision scenarios.
 
-> The most common weighting methods, according to Fathi and others (2021) are:
-> * Rating methods
-> * Ranking methods
-> * Pairwise comparison _see Saaty (1987)_
 
-Involves the computation of a consistency ratio, an indicator for the pairwise judgement consistency and thus a reference factor for determining the goodness of judgment (Chandio et al., 2013; Salwey et al., 2018)
-> * Boolean logic
-> * Fuzzy Logic
-> * MIF (Multi-influencing factor) _see Shaban et al., 2005; and Valverde et al., 2016_
-> * Hybrid Approaches
+## Weighting Methods
+
+List of weighting methods from [Fathi et al., 2021](https://link.springer.com/10.1007/978-3-030-68124-1_2)
+
+* Hybrid
+
+Combines multiple methods, balanced weighting
+
+* OWA - Ordered Weighting Average
+
+Ordered weighting, Controls decision-making behavior (risk attitude) 
+
+* Fuzzy Logic
+
+Degree of membership. Handles uncertainty and vaugness, deals with imprecise and qualitative data.
+
+* Boolean Logic
+
+Binary logic (0 or 1). Implements hard constraints. Simple, strict filtering
+
+* AHP - Analytic Hierarch Process
+
+ 
+Pairwise comparison, Derives subjective weights systematically, ensures consistency in judgment
+
+
+* WLC - Weighted Linear Combination 
+
+
+Weighted Sum, Allows trade-offs among criteria, easy to implement and interpret
+
+* WOE - Weight of Evidence
+
+Bayesian Probability, evaluates evidence-based importance, incorporates historical data effectively.
+
+
+## Decision Rules
+
+List of decision rules from List of weighting methods from [Fathi et al., 2021](https://link.springer.com/10.1007/978-3-030-68124-1_2)
+
+
+* Rating method
+* Ranking method
+* Pairwise comparison 
+* Boolean logic
+* Fuzzy Logic
+* MIF
+* Hybrid
+
 
 4. Sensitivity Analysis
 
