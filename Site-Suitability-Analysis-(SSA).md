@@ -177,6 +177,6 @@ There are no common guidelines on how GIS-based Multi-criteria Decision Analysis
 
 # Resources:
 
-Global MAR Inventory Database (Stefan and Ansems) 
+* [IGRAC - MAR Portal](https://ggis.un-igrac.org/view/marportal/)
 
-INOWAS 
+* [INOWAS Tools](https://dss.inowas.com/tools) 
