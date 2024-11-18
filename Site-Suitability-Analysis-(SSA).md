@@ -40,6 +40,8 @@ Multi-criteria decision analysis with GIS, often referred to as GIS-MCDA (Malcze
 
 Weighting methods define the relative importance of criteria, while decision rules apply those weights to evaluate and rank alternatives.
 
+![](https://github.com/travisz09/ATUR-Broad-Suitability-Analysis/blob/main/images/Weigting_digram.svg)
+
 # **Multi-criteria decision making (MCDM)**
 
 MCDM is a process used to evlate and rank multiple alternatives based on several conflicting criteria. It helps decision-makers systematically analyze trade-offs to select the best option in complex decision scenarios.
