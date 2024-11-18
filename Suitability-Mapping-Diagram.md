@@ -1,4 +1,4 @@
-```mermaid.js
+```mermaid
 ---
 config:
   layout: fixed
