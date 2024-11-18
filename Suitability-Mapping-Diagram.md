@@ -1,3 +1,8 @@
+```mermaid.js
+---
+config:
+  layout: fixed
+---
 flowchart TD
     n6["Topographic Characteristics"] --> n3["Infiltration capacity"] & n1["Excess Water"]
     n5["Subsurface/Lithology"] --> n7["Aquifer Storativity"] & n3
@@ -91,3 +96,4 @@ flowchart TD
     style n22 stroke:#D50000
     style n32 stroke:#D50000
     style n29 stroke:#000000
+```mermaid
